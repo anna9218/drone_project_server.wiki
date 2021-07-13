@@ -17,5 +17,6 @@ Upload Flight Application allows the user to upload drone flight logs, with dyna
 - [Maintenance Guide](https://874233f4-5d39-4ca9-98aa-a2bcc26dd1a5.filesusr.com/ugd/b9e182_3174d57d0a134cf58896fee3e4d8d81a.pdf)
 
 ## Project Website
-[Click here](https://shaioz2005.wixsite.com/dronesproject)
+Project's website which includes documentation and usage demonstration 
+[Click here to Proceed](https://shaioz2005.wixsite.com/dronesproject)
 
